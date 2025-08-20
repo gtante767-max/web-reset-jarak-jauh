@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reset Jauh By Zaxx Official</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      display: flex;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #141e30, #243b55);
+      color: #fff;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background: #1f2937;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      border-radius: 0 20px 20px 0;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 30px;
+      text-align: center;
+      color: #38bdf8;
+    }
+
+    .menu {
+      list-style: none;
+      flex-grow: 1;
+    }
+
+    .menu li {
+      margin: 15px 0;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: #d1d5db;
+      display: block;
+      padding: 12px 15px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .menu a:hover {
+      background: #2563eb;
+      color: #fff;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 14px;
+      color: #9ca3af;
+    }
+
+    /* Content */
+    .content {
+      flex-grow: 1;
+      padding: 40px;
+    }
+
+    .content h1 {
+      margin-bottom: 20px;
+      font-size: 28px;
+      color: #facc15;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      margin-bottom: 15px;
+      font-size: 22px;
+    }
+
+    .btn-reset {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 12px;
+      background: #ef4444;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn-reset:hover {
+      background: #dc2626;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>⚡ Remote Reset</h2>
+    <ul class="menu">
+      <li><a href="#">Dashboard</a></li>
+      <li><a href="#">Device List</a></li>
+      <li><a href="#">Logs</a></li>
+      <li><a href="#">Settings</a></li>
+    </ul>
+    <div class="footer">© 2025 Remote System</div>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <h1>Dashboard</h1>
+    <div class="card">
+      <h2>Status Perangkat</h2>
+      <p>Perangkat dalam kondisi <b>Online</b>.</p>
+      <button class="btn-reset" onclick="resetDevice()">🔄 Reset Sekarang</button>
+    </div>
+  </div>
+
+  <script>
+    function resetDevice() {
+      alert("⚡ Perangkat sedang direset jarak jauh...");
+      // Di sini bisa ditambahkan fetch/axios untuk request ke server backend
+    }
+  </script>
+</body>
+</html>
